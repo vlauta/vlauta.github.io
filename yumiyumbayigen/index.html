@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉米yum_鲜食玉米轻食品牌_玉米yum门店与产品</title>
+<meta name="description" content="玉米yum是专注鲜食玉米的轻食品牌，提供甜糯玉米、玉米饮品与季节限定甜品，坚持当季直采、当日蒸煮，在全国门店与线上同步发售。">
+<meta name="keywords" content="玉米yum,鲜食玉米,甜糯玉米,玉米饮品,玉米甜品,轻食品牌">
+<link rel="canonical" href="https://www.yumyum-corn.example/">
+<meta property="og:title" content="玉米yum_鲜食玉米轻食品牌_玉米yum门店与产品">
+<meta property="og:description" content="专注鲜食玉米的轻食品牌，当季直采、当日蒸煮，甜糯玉米与玉米饮品现制现售。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e9a93c;
+  --brand-deep:#c97f14;
+  --brand-soft:#fdf3e0;
+  --leaf:#3f7a52;
+  --ink:#1f2a24;
+  --ink-2:#4a5a52;
+  --paper:#f7f8f4;
+  --line:#e2e6dc;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,36,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,3rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,248,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#f7cf6c,var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.logo em{font-style:normal;color:var(--brand-deep)}
+nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem;flex-wrap:wrap}
+nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav a:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 78% 8%,rgba(233,169,60,.20),transparent 60%),
+    linear-gradient(160deg,#fbfaf5 0%,#f2f6ee 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--leaf);font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:34em}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;box-shadow:0 8px 18px rgba(201,127,20,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(201,127,20,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);rotate:.6deg}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:32rem}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;text-align:center}
+.stats strong{display:block;font-size:1.25rem;color:var(--brand-deep)}
+.stats span{font-size:.8rem;color:var(--ink-2)}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.alt .card{background:var(--paper)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0d19a}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.3rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:.6rem}
+.tag{display:inline-block;font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px;margin-bottom:.5rem}
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+/* timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.4rem;display:grid;gap:1.5rem}
+.timeline article{position:relative}
+.timeline article::before{
+  content:"";position:absolute;left:-1.97rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline time{font-size:.82rem;color:var(--brand-deep);font-weight:600}
+.timeline h3{margin:.25rem 0 .35rem}
+.timeline p{color:var(--ink-2);font-size:.94rem}
+/* interaction card */
+.interact{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.9rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.fav[aria-pressed="true"]{background:#eaf3ec;border-color:var(--leaf);color:var(--leaf)}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:2px solid var(--brand-deep);outline-offset:-2px}
+.faq-q span.icon{flex:none;transition:transform .25s;color:var(--brand-deep)}
+.faq-q[aria-expanded="true"] span.icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease}
+.faq-a.open{max-height:16rem;padding:0 1.1rem 1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+/* newsletter / cta band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),#e0a83f 60%,#eab958);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.9)}
+.band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-deep)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(201,127,20,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+/* footer */
+footer{background:#1f2a24;color:#cfd8d1;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;margin-top:0}
+footer a:hover{color:var(--brand)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.foot-bottom{border-top:1px solid #33413a;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{rotate:0deg;max-width:640px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.open{max-height:22rem}
+  nav ul{flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem}
+  nav a{display:block;padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="玉米yum 首页">
+      <span class="logo-mark" aria-hidden="true">玉</span>
+      <span>玉米<em>yum</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#news">玉米新鲜事</a></li>
+        <li><a href="#stores">门店与溯源</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">当季直采 · 当日蒸煮 · 现制现售</span>
+        <h1>玉米yum：把一根好玉米，做成每天的小期待</h1>
+        <p class="lead">玉米yum 是一个专注鲜食玉米的轻食品牌。我们从产地合作社选种、定级、装筐，到门店清晨现蒸、午间现调，用最少的人工干预保留玉米的清香与回甘。甜糯玉米、玉米饮品、玉米甜品三条产品线常年轮换，每个季节都有新的风味。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#products">看看本周产品</a>
+          <a class="btn btn-ghost" href="#stores">查找附近门店</a>
+        </div>
+        <div class="stats">
+          <div><strong>46 家</strong><span>城市门店</span></div>
+          <div><strong>12 小时</strong><span>从采摘到蒸煮</span></div>
+          <div><strong>3 条</strong><span>产品线</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=70" alt="玉米yum门店展示台上一排金黄的新鲜玉米棒，旁边摆放盛有玉米粒的浅色陶碗" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>品牌故事：好玉米来自“等一等”</h2>
+        <p>玉米yum 的第一家店开在社区菜市场旁，只有三平米和一口蒸锅。我们相信鲜食玉米最动人的状态出现在采摘后的十几个小时里，于是把“短链路”写成了品牌的底线。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1601593768799-76d2b0a3a5b8?auto=format&fit=crop&w=800&q=70" alt="清晨玉米地里社员掰下带须的甜糯玉米，玉米须青绿湿润" loading="lazy">
+          <div class="card-body">
+            <span class="tag">产地</span>
+            <h3>清晨采摘，上午到店</h3>
+            <p>合作基地分布在黄淮平原与西南丘陵，按成熟度分批次采收。带苞叶的玉米经过预冷后装筐发车，上午运抵门店，保留水分与甜度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="蒸锅冒着白色蒸汽，锅内整齐码放玉米yum的玉米棒，锅边摆有计时器" loading="lazy">
+          <div class="card-body">
+            <span class="tag">工艺</span>
+            <h3>不添加，只控制火候</h3>
+            <p>鲜食玉米只做蒸与煮。门店用定时蒸锅分段控温，甜玉米控制在嫩熟阶段，糯玉米再多蒸几分钟，出锅后刷一层薄薄的清水保持光泽。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=70" alt="店员将蒸好的玉米装入牛皮纸袋递到顾客手中，纸袋上印着玉米yum字样" loading="lazy">
+          <div class="card-body">
+            <span class="tag">日常</span>
+            <h3>一份轻食的小份量</h3>
+            <p>玉米yum 的包装尽量轻，纸袋、竹签、可降解餐盒。我们希望它既能代替一餐里的一块面包，也能在通勤路上成为一份不负担的早餐。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>产品系列：三条线，随季节更新</h2>
+        <p>甜糯玉米守着经典味道，玉米饮品负责清爽，玉米甜品接住下午的那一小口。点击下方标签可以筛选你关心的品类。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="corn" aria-pressed="false">鲜食玉米</button>
+        <button class="chip" data-filter="drink" aria-pressed="false">玉米饮品</button>
+        <button class="chip" data-filter="dessert" aria-pressed="false">玉米甜品</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 3 款当季产品。</p>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="corn">
+          <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=70" alt="玉米yum双色甜玉米切成两段，露出饱满的淡黄与紫红花籽" loading="lazy">
+          <div class="card-body">
+            <span class="tag">鲜食玉米</span>
+            <h3>双色甜玉米</h3>
+            <p>颗粒紧实、清甜带汁，适合直接手持，也适合配一份玉米浓汤。门店当天现蒸，售完即止。</p>
+            <div class="interact">
+              <button class="act like" aria-pressed="false">👍 点赞 <b data-count="128">128</b></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="drink">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=800&q=70" alt="一杯金黄色玉米yum鲜榨玉米汁放在木桌上，杯口有细腻泡沫" loading="lazy">
+          <div class="card-body">
+            <span class="tag">玉米饮品</span>
+            <h3>现磨玉米汁</h3>
+            <p>用嫩玉米粒现磨，保留细碎的谷物颗粒感，不额外加糖浆。热饮版本在冬季更受欢迎。</p>
+            <div class="interact">
+              <button class="act like" aria-pressed="false">👍 点赞 <b data-count="96">96</b></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="dessert">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=70" alt="一份玉米yum玉米布丁甜品，表面撒有烘烤玉米粒与少量莓果" loading="lazy">
+          <div class="card-body">
+            <span class="tag">玉米甜品</span>
+            <h3>烤玉米布丁</h3>
+            <p>玉米粒先烘烤出香，再与蛋奶混合低温烘烤。口感绵密，甜度克制，适合作为下午的收尾。</p>
+            <div class="interact">
+              <button class="act like" aria-pressed="false">👍 点赞 <b data-count="74">74</b></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>玉米新鲜事：产季、门店与厨房</h2>
+        <p>玉米yum 的内容更新围绕三件事：产地什么时候好吃、门店什么时候上新、后厨怎么把一根玉米做得更好。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <article>
+            <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+            <h3>冬季糯玉米进入最佳糖化期</h3>
+            <p>随着气温下降，糯玉米的淀粉转化速度放缓，蒸煮后的回甘更明显。玉米yum 西南基地的冬季批次已经完成分级，门店同步更新了蒸煮曲线。</p>
+          </article>
+          <article>
+            <time datetime="2026-12-09">2026 年 12 月 9 日</time>
+            <h3>玉米饮品新增热饮杯型</h3>
+            <p>现磨玉米汁增设 350ml 热饮杯，杯套采用更厚实的纸浆材质。冬季版本减少了搅拌时间，让谷物颗粒保留得更完整，喝起来更有饱腹感。</p>
+          </article>
+          <article>
+            <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+            <h3>三家社区店完成设备升级</h3>
+            <p>玉米yum 在杭州、成都与郑州的三家社区店更换了定时蒸锅与冷藏展示柜，蒸煮时间误差缩小到一分钟内，蒸后保温时间也做了重新标定。</p>
+          </article>
+          <article>
+            <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+            <h3>“带壳直采”试点扩大</h3>
+            <p>带苞叶运输能减少水分流失，试点基地从两处扩展到五处。装筐时按成熟度分层摆放，门店验收后直接进入预冷区，缩短了待处理时间。</p>
+          </article>
+        </div>
+        <div>
+          <figure class="card" style="margin:0 0 1.2rem">
+            <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=70" alt="玉米yum后厨中，工作人员正在检查刚采收的玉米棒成熟度并做分级记录" loading="lazy">
+            <div class="card-body">
+              <h3>玉米yum 的分级标准</h3>
+              <p>我们按颗粒饱满度、穗形整齐度与含水量三个维度给玉米分级。外观不够整齐的玉米不会被丢弃，而是进入玉米汁与布丁的生产环节，口感反而更细腻。这样既减少了损耗，也保证了门店鲜食玉米的稳定表现。</p>
+            </div>
+          </figure>
+          <figure class="card" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="玉米yum门店内顾客坐在窗边吃玉米棒，桌上放着玉米汁与纸质餐垫" loading="lazy">
+            <div class="card-body">
+              <h3>门店之外的小场景</h3>
+              <p>玉米yum 也在尝试把玉米做成更适合携带的形态：小份量的真空糯玉米、单人份玉米浓汤包。它们不进冷柜，常温即可存放，适合放在办公室抽屉里。</p>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stores">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>门店与溯源：看得见的一根玉米</h2>
+        <p>玉米yum 的每一批玉米都有批号，门店展示牌上会标明基地、采收日期与蒸煮时段。消费者扫码可以看到当批次的采收与运输记录。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>我们如何管理供应链</h3>
+          <p>玉米yum 的采购团队常驻基地，按周确认采收计划。玉米的成熟窗口很短，我们更愿意用“预订+预留”的方式锁定品质，而不是临时抢货。门店每日两次备货，避免长时间保温带来的口感下降。</p>
+          <p>预冷环节是鲜食玉米的关键。采收后的玉米在田头完成初步分拣，进入预冷区快速降温，随后装筐发车。我们把这套流程说明写进了门店手册，也向合作农户开放了操作培训。</p>
+          <h3>门店里的三分钟</h3>
+          <p>顾客下单后，玉米yum 的前台会从保温屉取出玉米，检查表面光泽与温度，再装入纸袋。整个过程通常不超过三分钟，我们希望这份效率来自准备充分，而不是赶时间。</p>
+        </div>
+        <div class="card" style="padding:1.2rem">
+          <h3 style="margin-top:0">附近门店（示意）</h3>
+          <p style="font-size:.92rem;color:var(--ink-2)">输入城市或商圈名，快速查看门店与营业时间。</p>
+          <label for="storeSearch" style="font-size:.85rem;color:var(--ink-2)">搜索门店</label>
+          <input id="storeSearch" type="search" placeholder="例如：杭州 / 西湖 / 成都" style="width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.45rem 0 .9rem;font-size:.92rem">
+          <ul id="storeList" style="list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.92rem">
+            <li data-store="杭州 西湖 湖滨" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem">杭州 · 西湖湖滨店 <span style="float:right;color:var(--leaf)">08:00–20:30</span></li>
+            <li data-store="成都 锦江 春熙" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem">成都 · 锦江春熙店 <span style="float:right;color:var(--leaf)">09:00–21:00</span></li>
+            <li data-store="郑州 金水 花园" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem">郑州 · 金水花园店 <span style="float:right;color:var(--leaf)">08:30–20:00</span></li>
+            <li data-store="上海 徐汇 衡山" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem">上海 · 徐汇衡山店 <span style="float:right;color:var(--leaf)">08:00–21:00</span></li>
+            <li data-store="西安 碑林 南门" style="border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem">西安 · 碑林南门店 <span style="float:right;color:var(--leaf)">09:00–20:30</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于玉米yum 的鲜食玉米、配送与门店服务，这里整理了几条被问得最多的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜食玉米买回家后怎么加热？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>蒸比煮更能保留甜度和香气。水开后上锅，甜玉米蒸六到八分钟，糯玉米蒸十到十二分钟。没有蒸锅时，可用微波炉搭配加湿容器短时加热，注意不要过度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">玉米yum 的玉米汁为什么不额外加糖？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>甜玉米本身含有足够糖分，现磨之后风味更直接。我们希望玉米汁喝起来像玉米本身，而不是甜味饮料，因此只在部分产品中按季节微调配方比例。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门店的玉米是每天现蒸的吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>是的。玉米yum 门店按早、午两个时段备货现蒸，保温时间有上限。售罄后不再追加当批次的长时间保温品，确保入口状态稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以团体预订或门店自提吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>支持。十份以上的订单建议提前一天联系门店，我们会按节奏安排蒸煮时段，减少等待。自提订单会单独标注取货时间，避免与现场订单混在一起。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>订阅玉米yum 的产季提醒</h2>
+          <p>新品上市、产季切换、门店活动，我们会用最少的频率通知你。不发送与玉米无关的内容，也随时可以退订。</p>
+        </div>
+        <div>
+          <button class="btn btn-ghost" id="subBtn">留下邮箱，接收产季提醒</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>玉米yum</h3>
+        <p style="font-size:.9rem">专注鲜食玉米的轻食品牌，坚持当季直采、当日蒸煮、现制现售，让一根好玉米成为日常的小期待。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#products">双色甜玉米</a></li>
+          <li><a href="#products">现磨玉米汁</a></li>
+          <li><a href="#products">烤玉米布丁</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#news">玉米新鲜事</a></li>
+          <li><a href="#stores">门店与溯源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>合作邮箱：hello@yumyum-corn.example</li>
+          <li>门店咨询：400-000-0000</li>
+          <li>服务时间：每日 09:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 玉米yum 版权所有</span>
+      <span>鲜食玉米 · 玉米饮品 · 玉米甜品</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  // 产品筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var note=document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter, n=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.dataset.cat===f);
+        card.style.display=match?'':'none';
+        if(match)n++;
+      });
+      note.textContent='当前显示 '+n+' 款'+(f==='all'?'当季产品。':chip.textContent+'类产品。');
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var b=btn.querySelector('b');
+      var num=parseInt(b.dataset.count,10);
+      num=pressed?num-1:num+1;
+      b.dataset.count=num;b.textContent=num;
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.firstChild.nodeValue=pressed?'👍 点赞 ':'👍 已赞 ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可分享链接：'+window.location.href);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var a=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      a.classList.toggle('open',!open);
+    });
+  });
+
+  // 门店搜索
+  var storeInput=document.getElementById('storeSearch');
+  var storeItems=document.querySelectorAll('#storeList li');
+  storeInput.addEventListener('input',function(){
+    var kw=storeInput.value.trim().toLowerCase();
+    var shown=0;
+    storeItems.forEach(function(li){
+      var hit=!kw||li.dataset.store.toLowerCase().indexOf(kw)>-1;
+      li.style.display=hit?'':'none';
+      if(hit)shown++;
+    });
+    if(shown===0){showToast('没有匹配的门店，试试其他关键词');}
+  });
+
+  // 订阅
+  document.getElementById('subBtn').addEventListener('click',function(){
+    showToast('已记录，你会在下个产季收到玉米yum 的提醒');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"玉米yum",
+  "alternateName":"玉米yum 鲜食玉米",
+  "description":"玉米yum 是专注鲜食玉米的轻食品牌，提供甜糯玉米、玉米饮品与玉米甜品，坚持当季直采、当日蒸煮、现制现售。",
+  "url":"https://www.yumyum-corn.example/",
+  "logo":"https://www.yumyum-corn.example/logo.png",
+  "slogan":"把一根好玉米，做成每天的小期待",
+  "areaServed":"中国",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"双色甜玉米","category":"鲜食玉米"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"现磨玉米汁","category":"玉米饮品"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"烤玉米布丁","category":"玉米甜品"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"鲜食玉米买回家后怎么加热？","acceptedAnswer":{"@type":"Answer","text":"建议蒸制，水开后上锅，甜玉米六到八分钟，糯玉米十到十二分钟。"}},
+    {"@type":"Question","name":"玉米yum 的玉米汁为什么不额外加糖？","acceptedAnswer":{"@type":"Answer","text":"甜玉米本身糖分充足，现磨后风味直接，我们希望保留玉米本来的味道。"}},
+    {"@type":"Question","name":"门店的玉米是每天现蒸的吗？","acceptedAnswer":{"@type":"Answer","text":"门店按早午两个时段现蒸备货，保温时间有上限，售罄后不追加长时间保温品。"}},
+    {"@type":"Question","name":"可以团体预订或门店自提吗？","acceptedAnswer":{"@type":"Answer","text":"支持团体预订与门店自提，十份以上建议提前一天联系门店安排蒸煮时段。"}}
+  ]
+}
+</script>
+</body>
+</html>
